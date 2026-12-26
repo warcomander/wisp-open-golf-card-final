@@ -58,9 +58,10 @@ def render(out_path):
     # Left scene column: the painting's right portion, where the wisp's
     # S-trail falls to the glowing orb beside the red flag at dawn.
     scene_w = 396
+    divider_w = 5
     img.paste(bg.crop((500, 0, 500 + scene_w, H)), (0, 0))
     d = ImageDraw.Draw(img)
-    d.rectangle([scene_w, 0, scene_w + 5, H], fill=(198, 154, 62))
+    d.rectangle([scene_w, 0, scene_w + divider_w, H], fill=(198, 154, 62))
 
     def tracked(x, y, text, f, fill, tracking=6):
         for ch in text:
